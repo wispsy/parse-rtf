@@ -31,3 +31,5 @@ uv run --frozen python scripts/check_distribution.py --output-dir dist
 
 The distribution is named `parse-rtf`; the Python import package is
 `parse_rtf`.
+
+See [release instructions](docs/releasing.md) for trusted PyPI publishing setup.
