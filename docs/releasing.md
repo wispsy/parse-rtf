@@ -31,7 +31,9 @@ git tag v0.1.0
 git push origin v0.1.0
 ```
 
-The tag-triggered workflow blocks publication unless release checks pass. The
-checks reject a tag that differs from the package version or points to a commit
-not contained in `main`; the publish job receives only the verified build
-artifacts.
+Creating the tag does not start CI. Dispatch the Release workflow on the
+protected tag with **publish** left off to qualify artifacts without upload.
+For an intentional new PyPI release, dispatch on the protected tag with
+**publish** enabled. The checks reject tags that differ from the package
+version or commits not contained in `main`. Upload is restricted to the
+qualified artifact hashes, and an existing PyPI version is refused.
