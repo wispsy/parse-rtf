@@ -5,7 +5,7 @@
     </td>
     <td valign="middle">
       <h1>parse-rtf</h1>
-      <a href="docs/native-toolchain.md"><img src="https://img.shields.io/badge/CI%20%F0%9F%8D%91-manual-lightgrey" alt="CI 🍑: manual" /></a>
+      <a href="docs/native-toolchain.md"><img src="https://img.shields.io/badge/CI%20%F0%9F%8D%91-self--hosted-lightgrey" alt="CI 🍑: self-hosted" /></a>
       <a href="https://pypi.org/project/parse-rtf/"><img src="https://img.shields.io/pypi/v/parse-rtf" alt="PyPI version" /></a>
       <a href="#quickstart"><img src="https://img.shields.io/badge/Python-3.14%2B-blue" alt="Python 3.14+" /></a>
     </td>

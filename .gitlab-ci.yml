@@ -1,7 +1,8 @@
-# Verification only. A user must explicitly start a branch pipeline.
+# This mirror does not run routine CI. Use the private Wispsy verifier or run
+# scripts/verify.py from a clean checkout. Keep a fallback definition available
+# for a separately reviewed change; do not start hosted jobs by default.
 workflow:
   rules:
-    - if: '$CI_PIPELINE_SOURCE == "web" && $CI_COMMIT_BRANCH'
     - when: never
 
 include:
