@@ -1,13 +1,13 @@
 <table>
   <tr>
     <td valign="middle">
-      <img src="docs/assets/parse-rtf-avatar.png" width="75" alt="parse-rtf mark" />
+      <img src="https://raw.githubusercontent.com/wispsy/parse-rtf/main/docs/assets/parse-rtf-avatar.png" width="75" alt="parse-rtf mark" />
     </td>
     <td valign="middle">
       <h1>parse-rtf</h1>
-      <a href="docs/native-toolchain.md"><img src="https://img.shields.io/badge/CI%20%F0%9F%8D%91-self--hosted-lightgrey" alt="CI 🍑: self-hosted" /></a>
-      <a href="https://pypi.org/project/parse-rtf/"><img src="https://img.shields.io/pypi/v/parse-rtf" alt="PyPI version" /></a>
-      <a href="#quickstart"><img src="https://img.shields.io/badge/Python-3.14%2B-blue" alt="Python 3.14+" /></a>
+      <a href="https://github.com/wispsy/parse-rtf/commits/main/"><img src="https://img.shields.io/github/checks-status/wispsy/parse-rtf/main?label=CI%20%F0%9F%8D%91" alt="CI 🍑" /></a>
+      <a href="https://pypi.org/project/parse-rtf/"><img src="https://img.shields.io/pypi/v/parse-rtf?label=pypi" alt="pypi" /></a>
+      <a href="https://www.python.org/downloads/"><img src="https://img.shields.io/badge/python-3.14%2B-blue" alt="python 3.14+" /></a>
     </td>
   </tr>
 </table>
@@ -43,7 +43,9 @@ projection; non-text destinations and formatting controls remain available in
 the syntax tree. Non-fatal limitations are reported in `Document.diagnostics`.
 
 The parser enforces configurable input-size, nesting, and node limits. See
-[supported syntax and API](docs/supported-syntax.md) and
-[security boundaries](docs/security.md).
+[supported syntax and API](https://github.com/wispsy/parse-rtf/blob/main/docs/supported-syntax.md) and
+[security boundaries](https://github.com/wispsy/parse-rtf/blob/main/docs/security.md).
 
-See the [verification guide](docs/native-toolchain.md) and [release instructions](docs/releasing.md).
+Run the [Evok](https://github.com/wispsy/evok) development profile using the
+[verification guide](https://github.com/wispsy/parse-rtf/blob/main/docs/native-toolchain.md).
+See the [release instructions](https://github.com/wispsy/parse-rtf/blob/main/docs/releasing.md).
