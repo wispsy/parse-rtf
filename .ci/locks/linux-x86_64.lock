@@ -3,7 +3,7 @@
     {
       "name": "parse-rtf",
       "path": ".",
-      "sha256": "09cdd386ffd6a1b6648dda316d8943d560e06515dc62584e4d7b16591d864b43"
+      "sha256": "f5794d726d71d7d223c16ad83c353ca99bf1d45977a5032b325d07da43b7471d"
     }
   ],
   "index": "https://pypi.org/simple/",

@@ -5,7 +5,7 @@
     </td>
     <td valign="middle">
       <h1>parse-rtf</h1>
-      <a href="https://github.com/wispsy/parse-rtf/commits/main/"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Frepos%2Fwispsy%2Fparse-rtf%2Fcommits%2Fmain%2Fstatus&amp;query=%24.statuses%5B%3F(%40.context%3D%3D%22Private%20runner%20qualification%22)%5D.state&amp;label=CI%20%F0%9F%8D%91" alt="CI 🍑" /></a>
+      <a href="https://github.com/wispsy/parse-rtf/commits/main/"><img src="https://img.shields.io/github/checks-status/wispsy/parse-rtf/main?label=CI%20%F0%9F%8D%91" alt="CI 🍑" /></a>
       <a href="https://pypi.org/project/parse-rtf/"><img src="https://img.shields.io/pypi/v/parse-rtf?label=pypi" alt="pypi" /></a>
       <a href="https://www.python.org/downloads/"><img src="https://img.shields.io/badge/python-3.14%2B-blue" alt="python 3.14+" /></a>
     </td>
