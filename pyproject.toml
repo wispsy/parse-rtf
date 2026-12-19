@@ -1,8 +1,8 @@
 [project]
 name = "parse-rtf"
-version = "0.1.0"
+version = "0.1.1"
 description = "Bounded, source-aware Rich Text Format parsing for Python"
-readme = "README-pypi.md"
+readme = "README.md"
 requires-python = ">=3.14"
 license = "MIT"
 license-files = ["LICENSE"]
